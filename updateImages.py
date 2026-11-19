@@ -253,11 +253,11 @@ def processImage(spriteIndex, shinyIndex, femIndex, backIndex):
             changedList.append(f'{simpleName} - {changed_colors_num} colors changed (+{len(added_colors)} -{len(removed_colors)}) ({pixelsChanged} pixels)')
     else: # If there is no previous image
         changedList.append(f'{simpleName} - New variant') # Mark as "New variant" to be read by updateDatabase.py
-
-    sliced_img.save(f"{savePath}.png", optimize=True, compress_level=9, pnginfo=None) # Save the image to the website folder
-
-    global biggestH, biggestW, thisH, thisW
+        
+    # Save the image to the website folder
+    sliced_img.save(f"{savePath}.png", optimize=True, compress_level=9, pnginfo=None)
     # Update the largest dimensions among all images
+    global biggestH, biggestW, thisH, thisW
     biggestH = max(biggestH, sliced_img.height)
     biggestW = max(biggestW, sliced_img.width)
     # Check that the size is the same between variants

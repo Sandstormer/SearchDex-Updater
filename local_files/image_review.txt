@@ -56,6 +56,10 @@
 1005_3b - New variant
 1008-ultimate-mode_1 - 10 colors changed (+5 -5) (1470 pixels)
 1008-ultimate-mode_1b - 10 colors changed (+5 -5) (1090 pixels)
+1009_0 - 40 colors changed (+25 -15) (size/pose changed)
+1009_1 - 40 colors changed (+25 -15) (size/pose changed)
+1009_0b - 35 colors changed (+21 -14) (size/pose changed)
+1009_1b - 35 colors changed (+21 -14) (size/pose changed)
 1011_0 - 37 colors changed (+20 -17) (size/pose changed)
 1011_1 - 40 colors changed (+20 -20) (size/pose changed)
 1011_2 - 29 colors changed (+17 -12) (size/pose changed)
@@ -84,6 +88,26 @@
 1019_1b - 43 colors changed (+28 -15) (size/pose changed)
 1019_2b - 46 colors changed (+27 -19) (size/pose changed)
 1019_3b - 48 colors changed (+28 -20) (size/pose changed)
+1020_0 - 53 colors changed (+38 -15) (size/pose changed)
+1020_1 - 55 colors changed (+39 -16) (size/pose changed)
+1020_0b - 40 colors changed (+26 -14) (size/pose changed)
+1020_1b - 40 colors changed (+26 -14) (size/pose changed)
+1021_0 - 39 colors changed (+25 -14) (size/pose changed)
+1021_1 - 41 colors changed (+26 -15) (size/pose changed)
+1021_0b - 35 colors changed (+19 -16) (size/pose changed)
+1021_1b - 34 colors changed (+19 -15) (size/pose changed)
+1024-stellar_0 - 204 colors changed (+66 -138) (size/pose changed)
+1024-stellar_1 - 207 colors changed (+67 -140) (size/pose changed)
+1024-stellar_0b - 130 colors changed (+29 -101) (size/pose changed)
+1024-stellar_1b - 130 colors changed (+29 -101) (size/pose changed)
+1024-terastal_0 - 45 colors changed (+31 -14) (size/pose changed)
+1024-terastal_1 - 45 colors changed (+31 -14) (size/pose changed)
+1024-terastal_0b - 38 colors changed (+27 -11) (size/pose changed)
+1024-terastal_1b - 39 colors changed (+27 -12) (size/pose changed)
+1024_0 - 35 colors changed (+20 -15) (size/pose changed)
+1024_1 - 35 colors changed (+20 -15) (size/pose changed)
+1024_0b - 30 colors changed (+17 -13) (size/pose changed)
+1024_1b - 30 colors changed (+17 -13) (size/pose changed)
 1025_0 - 34 colors changed (+17 -17) (size/pose changed)
 1025_1 - 34 colors changed (+17 -17) (size/pose changed)
 1025_0b - 24 colors changed (+12 -12) (size/pose changed)
@@ -730,7 +754,7 @@
 208_2 - New variant
 208_3 - New variant
 208_0f - 4 colors changed (+4 -0) (size/pose changed)
-208_1f - 0 colors changed (+0 -0) (size/pose changed)
+208_1f - 4 colors changed (+4 -0) (size/pose changed)
 208_2f - New variant
 208_3f - New variant
 208_0b - 3 colors changed (+3 -0) (size/pose changed)
@@ -2330,6 +2354,7 @@
 806_3 - New variant
 806_2b - New variant
 806_3b - New variant
+809-gigantamax_1 - 0 colors changed (+0 -0) (6 pixels)
 82_0 - 0 colors changed (+0 -0) (size/pose changed)
 82_1 - 0 colors changed (+0 -0) (size/pose changed)
 82_2 - 0 colors changed (+0 -0) (size/pose changed)
@@ -2683,8 +2708,8 @@
 946_1 - 25 colors changed (+14 -11) (size/pose changed)
 946_0b - 21 colors changed (+10 -11) (size/pose changed)
 946_1b - 21 colors changed (+10 -11) (size/pose changed)
-947_0 - 39 colors changed (+26 -13) (size/pose changed)
-947_1 - 39 colors changed (+26 -13) (size/pose changed)
+947_0 - 29 colors changed (+16 -13) (size/pose changed)
+947_1 - 29 colors changed (+16 -13) (size/pose changed)
 947_0b - 29 colors changed (+16 -13) (size/pose changed)
 947_1b - 29 colors changed (+16 -13) (size/pose changed)
 95_0 - 0 colors changed (+0 -0) (size/pose changed)
