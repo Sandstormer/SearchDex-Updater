@@ -241,7 +241,7 @@ for index,line in enumerate(abilityData): # Loop through all the ability lines f
         #     # Print those lines to make sure I'm not missing anything important
         #     print(abilityName, line)
 
-# Read all the move attributes from the game data
+# Read all the move attributes from the game data file:///\.\game_files\src\data\moves\move.ts
 #region Read Moves
 print('\n=========== Reading moves ===========\n')
 with open(f'{pathData}/moves/move.ts', "r", encoding="utf-8", errors="replace") as f:
@@ -474,7 +474,7 @@ for line in moveData: # Loop through all the move lines from the game code
             tagList.append(37)
         elif 'LeechSeedAttr' in line: # leech seed
             tagList.append(24)
-        elif 'TrappedTag' in line: # no retreat
+        elif 'BattlerTagType.NO_RETREAT' in line: # no retreat
             tagList.append(54)
         elif 'TRAPPED' in line: # mean look
             tagList.append(55)
@@ -552,9 +552,10 @@ for fidLine in orderedData:
     if sum([1 for line in fidLine[2] if line[0] > 1]) > 1: # Check for moves with multiple procs (e.g. Fire Fang)
         multiProcs.append(fidLine)
 if len(multiProcs) != 4:
-    print('There should be 4 attacks with multiple procs')
+    print('There should be 4 attacks with multiple procs:\n    Fire Fang, Ice Fang, Thunder Fang, Triple Arrows')
+    print('Here are the moves that were found to have multiple procs:')
     for line in multiProcs:
-        print('Multiple procs found in',line[1])
+        print('    Multiple procs found in',line[1])
 
 # Read the upgrade cost data
 with open(f'{pathData}/balance/starters.ts', "r", encoding="utf-8", errors="replace") as f:

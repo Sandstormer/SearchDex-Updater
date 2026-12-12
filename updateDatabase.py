@@ -517,7 +517,7 @@ for index,line in enumerate(allFilters):
         fidThreshold.append(index) # Find the threshold of each filter category
 fidThreshold.append(len(allFilters))
 if fidThreshold[0] != 18:  throwError('Wrong number of types')
-if fidThreshold[1] != 335: throwError('Wrong number of abilities')
+if fidThreshold[1] != 336: throwError('Wrong number of abilities')
 # Write some variables to files, which are read by my other scripts, and some are written to the website
 with open("local_files/my_json/allFilters.json", "w") as f:
     json.dump(allFilters, f, indent=4)

@@ -2283,35 +2283,36 @@
 781_2b - 0 colors changed (+0 -0) (size/pose changed)
 781_3b - 0 colors changed (+0 -0) (size/pose changed)
 782_1b - 1 colors changed (+1 -0) (8 pixels)
-785_0 - 2 colors changed (+1 -1) (size/pose changed)
-785_1 - 14 colors changed (+7 -7) (size/pose changed)
+785_0 - 9 colors changed (+8 -1) (size/pose changed)
+785_1 - 23 colors changed (+15 -8) (size/pose changed)
 785_2 - New variant
 785_3 - New variant
-785_0b - 0 colors changed (+0 -0) (size/pose changed)
-785_1b - 14 colors changed (+7 -7) (size/pose changed)
+785_0b - 8 colors changed (+7 -1) (size/pose changed)
+785_1b - 22 colors changed (+14 -8) (size/pose changed)
 785_2b - New variant
 785_3b - New variant
-786_0 - 2 colors changed (+1 -1) (size/pose changed)
-786_1 - 20 colors changed (+10 -10) (size/pose changed)
+786_0 - 6 colors changed (+5 -1) (size/pose changed)
+786_1 - 26 colors changed (+15 -11) (size/pose changed)
 786_2 - New variant
 786_3 - New variant
-786_0b - 0 colors changed (+0 -0) (size/pose changed)
-786_1b - 20 colors changed (+10 -10) (size/pose changed)
+786_0b - 6 colors changed (+5 -1) (size/pose changed)
+786_1b - 26 colors changed (+15 -11) (size/pose changed)
 786_2b - New variant
 786_3b - New variant
-787_0 - 2 colors changed (+1 -1) (3138 pixels)
-787_1 - 12 colors changed (+6 -6) (1340 pixels)
+787_0 - 7 colors changed (+6 -1) (3138 pixels)
+787_1 - 19 colors changed (+12 -7) (4451 pixels)
 787_2 - New variant
 787_3 - New variant
-787_0b - 2 colors changed (+0 -2) (18 pixels)
-787_1b - 14 colors changed (+6 -8) (1494 pixels)
+787_0b - 9 colors changed (+6 -3) (3261 pixels)
+787_1b - 21 colors changed (+12 -9) (4737 pixels)
 787_2b - New variant
 787_3b - New variant
-788_0 - 2 colors changed (+1 -1) (1400 pixels)
-788_1 - 14 colors changed (+7 -7) (1144 pixels)
+788_0 - 5 colors changed (+4 -1) (1400 pixels)
+788_1 - 19 colors changed (+11 -8) (2544 pixels)
 788_2 - New variant
 788_3 - New variant
-788_1b - 14 colors changed (+7 -7) (1512 pixels)
+788_0b - 5 colors changed (+4 -1) (1603 pixels)
+788_1b - 19 colors changed (+11 -8) (3115 pixels)
 788_2b - New variant
 788_3b - New variant
 789_1 - 20 colors changed (+10 -10) (1719 pixels)
