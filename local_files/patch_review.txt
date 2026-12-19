@@ -7,6 +7,8 @@ Mega Beedrill: Cross Poison added to Great TM
 Mega Beedrill: Pollen Puff added to Ultra TM
 Mega Beedrill: Skitter Smack added to Great TM
 Cool Cosplay Pikachu: Passive changed from Iron Fist to Steely Spirit
+Sandshrew: newVariants changed from 1 to 
+Sandslash: newVariants changed from 1 to 
 Meowth: cost changed from 3 to 2
 Gigantamax Meowth: cost changed from 3 to 2
 Persian: cost changed from 3 to 2
@@ -14,7 +16,77 @@ Machop: Brutal Swing added to Common TM
 Machoke: Brutal Swing added to Common TM
 Machamp: Brutal Swing added to Common TM
 Gigantamax Machamp: Brutal Swing added to Common TM
+Bellsprout: Growth changed from Level 7 to Level 1
+Bellsprout: Wrap changed from Level 11 to Level 7
+Bellsprout: Acid changed from Level 23 to Level 11
+Bellsprout: Razor Leaf changed from Level 39 to Level 19
+Bellsprout: Knock Off changed from Level 27 to Level 23
+Bellsprout: Sweet Scent changed from Level 29 to Level 27
+Bellsprout: Poison Jab changed from Level 41 to Level 29
+Bellsprout: Sludge Wave changed from Level 54 to Level 39
+Bellsprout: Slam changed from Level 47 to Level 41
+Bellsprout: Wring Out changed from Level 50 to Level 44
+Bellsprout: Power Whip changed from Level 58 to Level 47
+Weepinbell: Toxic Spikes added to Mushroom
+Weepinbell: Growth changed from Level 7 to Level 1
+Weepinbell: Wrap changed from Level 11 to Level 7
+Weepinbell: Acid changed from Level 24 to Level 11
+Weepinbell: Razor Leaf changed from Level 44 to Level 19
+Weepinbell: Knock Off changed from Level 29 to Level 24
+Weepinbell: Sweet Scent changed from Level 32 to Level 29
+Weepinbell: Poison Jab changed from Level 47 to Level 32
+Weepinbell: Sludge Wave changed from Level 58 to Level 41
+Weepinbell: Slam changed from Level 54 to Level 44
+Weepinbell: Wring Out changed from Level 50 to Level 47
+Weepinbell: Power Whip changed from Level 64 to Level 54
+Victreebel: Stockpile changed from Level 36 to Mushroom
+Victreebel: Spit Up changed from Level 36 to Mushroom
+Victreebel: Swallow changed from Level 36 to Mushroom
+Victreebel: Slam changed from Level 54 to Level 1
+Victreebel: Growth changed from Level 7 to Level 1
+Victreebel: Wrap changed from Level 11 to Level 7
+Victreebel: Acid changed from Level 24 to Level 11
+Victreebel: Razor Leaf changed from Level 1 to Level 19
+Victreebel: Knock Off changed from Level 29 to Level 24
+Victreebel: Sweet Scent changed from Level 1 to Level 29
+Victreebel: Poison Jab changed from Level 47 to Level 32
+Victreebel: Sludge Wave changed from Level 58 to Level 41
+Victreebel: Wring Out changed from Level 50 to Level 47
+Victreebel: Power Whip changed from Level 64 to Level 54
+Victreebel: Leaf Storm changed from Level 32 to Level 58
+Mega Victreebel: Stockpile changed from Level 36 to Mushroom
+Mega Victreebel: Spit Up changed from Level 36 to Mushroom
+Mega Victreebel: Swallow changed from Level 36 to Mushroom
+Mega Victreebel: Slam changed from Level 54 to Level 1
+Mega Victreebel: Growth changed from Level 7 to Level 1
+Mega Victreebel: Wrap changed from Level 11 to Level 7
+Mega Victreebel: Acid changed from Level 24 to Level 11
+Mega Victreebel: Razor Leaf changed from Level 1 to Level 19
+Mega Victreebel: Knock Off changed from Level 29 to Level 24
+Mega Victreebel: Sweet Scent changed from Level 1 to Level 29
+Mega Victreebel: Poison Jab changed from Level 47 to Level 32
+Mega Victreebel: Sludge Wave changed from Level 58 to Level 41
+Mega Victreebel: Wring Out changed from Level 50 to Level 47
+Mega Victreebel: Power Whip changed from Level 64 to Level 54
+Mega Victreebel: Leaf Storm changed from Level 32 to Level 58
+Tentacool: newVariants changed from 1 to 
+Tentacruel: newVariants changed from 1 to 
+Geodude: shvar changed from 1 to 3
+Geodude: newVariants changed from  to 1
+Graveler: shvar changed from 1 to 3
+Graveler: newVariants changed from  to 1
+Golem: shvar changed from 1 to 3
+Golem: newVariants changed from  to 1
+Shellder: newVariants changed from 1 to 
 Cloyster: Passive changed from Ice Scales to Sturdy
+Cloyster: newVariants changed from 1 to 
+Haunter: newVariants changed from 1 to 
+Gengar: newVariants changed from 1 to 
+Mega Gengar: newVariants changed from 1 to 
+Gigantamax Gengar: newVariants changed from 1 to 
+Onix: newVariants changed from 1 to 
+Drowzee: newVariants changed from 1 to 
+Hypno: newVariants changed from 1 to 
 Gigantamax Kingler: HP changed from 92 to 90
 Gigantamax Kingler: SpDef changed from 65 to 70
 Gigantamax Kingler: Speed changed from 73 to 70
@@ -22,6 +94,8 @@ Kangaskhan: Rare Egg Move changed from Seismic Toss to Storm Throw
 Starmie: Ice Spinner added to Great TM
 Mega Starmie: Ice Spinner added to Great TM
 Mr Mime: Haze added to Common TM
+Mr Mime: shvar changed from 1 to 3
+Mr Mime: newVariants changed from  to 1
 Pinsir: Hard Press added to Great TM
 Pinsir: Lunge added to Great TM
 Pinsir: Pounce added to Common TM
@@ -43,20 +117,51 @@ Gigantamax Snorlax: SpAtk changed from 85 to 115
 Gigantamax Snorlax: Speed changed from 30 to 10
 Meganium: Pollen Puff added to Ultra TM
 Mega Meganium: Pollen Puff added to Ultra TM
+Cyndaquil: newVariants changed from 1 to 
+Quilava: newVariants changed from 1 to 
+Typhlosion: newVariants changed from 1 to 
 Ariados: Assurance added to Common TM
 Ampharos: Rising Voltage added to Great TM
 Mega Ampharos: Rising Voltage added to Great TM
+Sunkern: shvar changed from 1 to 3
+Sunkern: newVariants changed from  to 1
+Sunflora: shvar changed from 1 to 3
+Sunflora: newVariants changed from  to 1
 Espeon: Play Rough added to Great TM
 Umbreon: Play Rough added to Great TM
+Steelix: newVariants changed from 1 to 
+Mega Steelix: newVariants changed from 1 to 
+Snubbull: newVariants changed from 1 to 
+Granbull: newVariants changed from 1 to 
 Remoraid: Passive changed from Simple to Special Order
 Remoraid: Egg Move 2 changed from Take Heart to Electro Shot
+Remoraid: newVariants changed from 1 to 
 Octillery: Passive changed from Simple to Special Order
+Octillery: newVariants changed from 1 to 
+Delibird: shvar changed from 1 to 3
+Delibird: newVariants changed from  to 1
 Houndoom: Scorching Sands added to Great TM
 Mega Houndoom: Scorching Sands added to Great TM
 Porygon2: Volt Switch added to Egg & Great TM
 Porygon2: Self Destruct added to Mushroom
 Porygon2: Confuse Ray added to Common TM
+Stantler: shvar changed from 1 to 3
+Stantler: newVariants changed from  to 1
 Smeargle: Egg Move 3 changed from Salt Cure to Natures Madness
+Ho Oh: Egg Move 1 changed from Beak Blast to Drill Peck
+Treecko: newVariants changed from 1 to 
+Grovyle: newVariants changed from 1 to 
+Sceptile: newVariants changed from 1 to 
+Mega Sceptile: newVariants changed from 1 to 
+Mudkip: newVariants changed from 1 to 
+Marshtomp: newVariants changed from 1 to 
+Swampert: newVariants changed from 1 to 
+Mega Swampert: newVariants changed from 1 to 
+Lotad: newVariants changed from 1 to 
+Lombre: newVariants changed from 1 to 
+Ludicolo: newVariants changed from 1 to 
+Surskit: newVariants changed from 1 to 
+Masquerain: newVariants changed from 1 to 
 Medicham: Coaching added to Common TM
 Mega Medicham: Coaching added to Common TM
 Manectric: Pounce added to Common TM
@@ -65,8 +170,14 @@ Mega Manectric: Pounce added to Common TM
 Mega Manectric: Trailblaze added to Great TM
 Sharpedo: Chilling Water added to Common TM
 Mega Sharpedo: Chilling Water added to Common TM
+Numel: shvar changed from 1 to 3
+Numel: newVariants changed from  to 1
 Camerupt: Burning Jealousy added to Great TM
+Camerupt: shvar changed from 1 to 3
+Camerupt: newVariants changed from  to 1
 Mega Camerupt: Burning Jealousy added to Great TM
+Mega Camerupt: shvar changed from 1 to 3
+Mega Camerupt: newVariants changed from  to 1
 Spoink: Odor Sleuth changed from Level 10 to Level 1
 Spoink: Hypnosis added to Level 18
 Spoink: Confuse Ray changed from Level 18 to Level 21
@@ -79,11 +190,17 @@ Zangoose: Egg Move 2 changed from Headlong Rush to U Turn
 Zangoose: Rare Egg Move changed from Extreme Speed to Headlong Rush
 Seviper: Power Whip added to Ultra TM
 Seviper: Scale Shot added to Ultra TM
+Baltoy: shvar changed from 1 to 3
+Baltoy: newVariants changed from  to 1
+Claydol: shvar changed from 1 to 3
+Claydol: newVariants changed from  to 1
 Castform: Chilling Water added to Common TM
 Sunny Castform: Chilling Water added to Common TM
 Rainy Castform: Chilling Water added to Common TM
 Snowy Castform: Chilling Water added to Common TM
 Kecleon: Scale Shot added to Ultra TM
+Duskull: newVariants changed from 1 to 
+Dusclops: newVariants changed from 1 to 
 Chimecho: Screech added to Great TM
 Mega Chimecho: Screech added to Great TM
 Absol: Trailblaze added to Great TM
@@ -100,8 +217,14 @@ Attack Deoxys: Icy Wind removed from Great TM
 Defense Deoxys: Icy Wind removed from Great TM
 Defense Deoxys: Cosmic Power removed from Great TM
 Roserade: Trailblaze added to Great TM
+Cranidos: newVariants changed from 1 to 
 Rampardos: Meteor Beam added to Ultra TM
+Rampardos: newVariants changed from 1 to 
+Shieldon: shvar changed from 1 to 3
+Shieldon: newVariants changed from  to 1
 Bastiodon: Steel Roller added to Great TM
+Bastiodon: shvar changed from 1 to 3
+Bastiodon: newVariants changed from  to 1
 Sandy Wormadam: Synthesis removed from Great TM
 Sandy Wormadam: Bullet Seed removed from Great TM
 Sandy Wormadam: Energy Ball removed from Great TM
@@ -112,6 +235,10 @@ Trash Wormadam: Bullet Seed removed from Great TM
 Trash Wormadam: Energy Ball removed from Great TM
 Trash Wormadam: Leaf Storm removed from Ultra TM
 Trash Wormadam: Grass Knot removed from Great TM
+Combee: shvar changed from 1 to 3
+Combee: newVariants changed from  to 1
+Vespiquen: shvar changed from 1 to 3
+Vespiquen: newVariants changed from  to 1
 Drifloon: Egg Move 2 changed from Mind Blown to Aeroblast
 Drifloon: Rare Egg Move changed from Oblivion Wing to Mind Blown
 Buneary: Draining Kiss added to Great TM
@@ -121,10 +248,20 @@ Lopunny: Draining Kiss added to Great TM
 Mega Lopunny: Trailblaze added to Great TM
 Mega Lopunny: Pounce added to Common TM
 Mega Lopunny: Draining Kiss added to Great TM
+Glameow: newVariants changed from 1 to 
+Purugly: newVariants changed from 1 to 
 Mime Jr: Haze added to Common TM
+Mime Jr: shvar changed from 1 to 3
+Mime Jr: newVariants changed from  to 1
 Croagunk: Rare Egg Move changed from Victory Dance to Surging Strikes
-Snover: Passive changed from Slush Rush to Snow Cloak
-Abomasnow: Passive changed from Slush Rush to Snow Cloak
+Snover: Passive changed from Slush Rush to Ice Body
+Snover: shvar changed from 1 to 3
+Snover: newVariants changed from  to 1
+Abomasnow: Passive changed from Slush Rush to Ice Body
+Abomasnow: shvar changed from 1 to 3
+Abomasnow: newVariants changed from  to 1
+Mega Abomasnow: shvar changed from 1 to 3
+Mega Abomasnow: newVariants changed from  to 1
 Leafeon: Play Rough added to Great TM
 Glaceon: Play Rough added to Great TM
 Gliscor: Passive changed from Toxic Boost to Tough Claws
@@ -132,6 +269,7 @@ Porygon Z: Volt Switch added to Egg & Great TM
 Porygon Z: Self Destruct added to Mushroom
 Porygon Z: Metal Sound added to Great TM
 Porygon Z: Confuse Ray added to Common TM
+Dusknoir: newVariants changed from 1 to 
 Uxie: Egg Move 1 changed from Lumina Crash to Sparkly Swirl
 Heatran: First Impression removed from Ultra TM
 Mega Heatran: ab1 changed from Flash Fire to Water Compaction
@@ -149,38 +287,90 @@ Cresselia: Lunar Blessing changed from Level 72 to Level 66
 Emboar: Slack Off added to Mushroom
 Mega Emboar: Slack Off added to Mushroom
 Watchog: Trailblaze added to Great TM
+Purrloin: shvar changed from 1 to 3
+Purrloin: newVariants changed from  to 1
 Liepard: Trailblaze added to Great TM
+Liepard: shvar changed from 1 to 3
+Liepard: newVariants changed from  to 1
 Simisage: Grassy Glide added to Common TM
 Simisear: Burning Jealousy added to Great TM
 Simisear: Temper Flare added to Great TM
 Audino: Chilling Water added to Common TM
 Mega Audino: Chilling Water added to Common TM
+Sewaddle: newVariants changed from 1 to 
+Swadloon: newVariants changed from 1 to 
+Leavanny: newVariants changed from 1 to 
+Red Striped Basculin: newVariants changed from 1 to 
+Blue Striped Basculin: newVariants changed from 1 to 
 Darumaka: Egg Move 2 changed from Zippy Zap to Thunder Punch
+Gigantamax Garbodor: newVariants changed from  to 1
 Zorua: Egg Move 1 changed from Malignant Chain to Sludge Wave
 Zorua: Egg Move 3 changed from Secret Sword to Aura Sphere
 Solosis: Egg Move 1 changed from Mist Ball to Luster Purge
 Solosis: Egg Move 3 changed from Flamethrower to Aura Sphere
+Ducklett: newVariants changed from 1 to 
+Swanna: newVariants changed from 1 to 
 Vanilluxe: Ice Spinner added to Great TM
+Spring Deerling: shvar changed from 1 to 3
+Spring Deerling: newVariants changed from  to 1
+Summer Deerling: shvar changed from 1 to 3
+Summer Deerling: newVariants changed from  to 1
+Autumn Deerling: shvar changed from 1 to 3
+Autumn Deerling: newVariants changed from  to 1
+Winter Deerling: shvar changed from 1 to 3
+Winter Deerling: newVariants changed from  to 1
+Spring Sawsbuck: shvar changed from 1 to 3
+Spring Sawsbuck: newVariants changed from  to 1
+Summer Sawsbuck: shvar changed from 1 to 3
+Summer Sawsbuck: newVariants changed from  to 1
+Autumn Sawsbuck: shvar changed from 1 to 3
+Autumn Sawsbuck: newVariants changed from  to 1
+Winter Sawsbuck: shvar changed from 1 to 3
+Winter Sawsbuck: newVariants changed from  to 1
 Foongus: Egg Move 3 changed from Foul Play to Acid Spray
 Foongus: Foul Play changed from Egg & Ultra TM to Ultra TM
 Amoonguss: Foul Play changed from Egg & Ultra TM to Ultra TM
 Alomomola: Egg Move 1 changed from Flip Turn to Scald
 Alomomola: Scald changed from Great TM to Egg & Great TM
 Alomomola: Flip Turn changed from Egg & Common TM to Common TM
+Klink: shvar changed from 1 to 3
+Klink: newVariants changed from  to 1
+Klang: shvar changed from 1 to 3
+Klang: newVariants changed from  to 1
+Klinklang: shvar changed from 1 to 3
+Klinklang: newVariants changed from  to 1
+Cubchoo: shvar changed from 1 to 3
+Cubchoo: newVariants changed from  to 1
+Beartic: shvar changed from 1 to 3
+Beartic: newVariants changed from  to 1
+Cryogonal: shvar changed from 1 to 3
+Cryogonal: newVariants changed from  to 1
 Deino: Passive changed from No Guard to Sheer Force
 Zweilous: Passive changed from No Guard to Sheer Force
 Terrakion: Iron Head changed from Great TM to Level 67
 Terrakion: Heavy Slam removed from Level 67
 Black Kyurem: Passive changed from Hadron Engine to Snow Warning
 White Kyurem: Passive changed from Orichalcum Pulse to Snow Warning
+Chespin: newVariants changed from 1 to 
+Quilladin: newVariants changed from 1 to 
 Chesnaught: Steel Roller added to Great TM
+Chesnaught: newVariants changed from 1 to 
 Mega Chesnaught: Steel Roller added to Great TM
+Mega Chesnaught: newVariants changed from 1 to 
 Greninja: Skitter Smack added to Great TM
 Mega Greninja: Skitter Smack added to Great TM
-Fletchling: Egg Move 1 changed from Drill Run to Bulk Up
-Fletchling: Egg Move 3 changed from Head Smash to High Jump Kick
-Talonflame: Bulk Up changed from Great TM to Egg & Great TM
+Bunnelby: newVariants changed from 1 to 
+Diggersby: newVariants changed from 1 to 
+Fletchling: Egg Move 1 changed from Drill Run to Swords Dance
+Fletchling: Egg Move 3 changed from Head Smash to Close Combat
+Fletchling: Swords Dance changed from Great TM to Egg & Great TM
+Fletchinder: Swords Dance changed from Great TM to Egg & Great TM
+Talonflame: Swords Dance changed from Great TM to Egg & Great TM
+Pancham: shvar changed from 1 to 3
+Pancham: newVariants changed from  to 1
 Pangoro: Brutal Swing added to Common TM
+Pangoro: shvar changed from 1 to 3
+Pangoro: newVariants changed from  to 1
 Female Meowstic: Imprison removed from Common TM
 Female Meowstic: Misty Terrain removed from Common TM
 Doublade: Zen Headbutt added to Great TM
@@ -197,27 +387,117 @@ Mega Malamar: Zen Headbutt added to Great TM
 Binacle: Passive changed from Sap Sipper to Compound Eyes
 Barbaracle: Passive changed from Sap Sipper to Compound Eyes
 Mega Barbaracle: Passive changed from No Guard to Compound Eyes
+Helioptile: newVariants changed from 1 to 
 Heliolisk: Pounce added to Common TM
 Heliolisk: Trailblaze added to Great TM
+Heliolisk: newVariants changed from 1 to 
 Tyrunt: Dragon Cheer added to Common TM
 Tyrantrum: Dragon Cheer added to Common TM
 Aurorus: Chilling Water added to Common TM
 Aurorus: Ice Spinner added to Great TM
 Hawlucha: Air Slash added to Great TM
 Mega Hawlucha: Air Slash added to Great TM
+Phantump: newVariants changed from 1 to 
+Trevenant: newVariants changed from 1 to 
+Pumpkaboo: newVariants changed from 1 to 
+Small Pumpkaboo: newVariants changed from 1 to 
+Large Pumpkaboo: newVariants changed from 1 to 
+Jumbo Pumpkaboo: newVariants changed from 1 to 
+Gourgeist: newVariants changed from 1 to 
+Small Gourgeist: newVariants changed from 1 to 
+Large Gourgeist: newVariants changed from 1 to 
+Jumbo Gourgeist: newVariants changed from 1 to 
+Active Xerneas: newVariants changed from  to 1
+Yveltal: newVariants changed from  to 1
+Diancie: shvar changed from 1 to 3
+Diancie: newVariants changed from  to 1
+Mega Diancie: shvar changed from 1 to 3
+Mega Diancie: newVariants changed from  to 1
+Volcanion: shvar changed from 1 to 3
+Volcanion: newVariants changed from  to 1
+Litten: shvar changed from 1 to 3
+Litten: newVariants changed from  to 1
+Torracat: shvar changed from 1 to 3
+Torracat: newVariants changed from  to 1
+Incineroar: shvar changed from 1 to 3
+Incineroar: newVariants changed from  to 1
+Crabrawler: shvar changed from 1 to 3
+Crabrawler: newVariants changed from  to 1
+Crabominable: shvar changed from 1 to 3
+Crabominable: newVariants changed from  to 1
+Mega Crabominable: shvar changed from 1 to 3
+Mega Crabominable: newVariants changed from  to 1
 Midnight Lycanroc: Drill Run removed from Great TM
 Midnight Lycanroc: Tail Slap removed from Great TM
 Dusk Lycanroc: Sunny Day removed from Common TM
+Mudbray: newVariants changed from 1 to 
+Mudsdale: newVariants changed from 1 to 
+Stufful: shvar changed from 1 to 3
+Stufful: newVariants changed from  to 1
+Bewear: shvar changed from 1 to 3
+Bewear: newVariants changed from  to 1
+Passimian: shvar changed from 1 to 3
+Passimian: newVariants changed from  to 1
+Komala: shvar changed from 1 to 3
+Komala: newVariants changed from  to 1
 Drampa: Dragon Cheer added to Common TM
 Mega Drampa: Dragon Cheer added to Common TM
-Nihilego: Egg Move 3 changed from Earth Power to Giga Drain
+Tapu Koko: newVariants changed from 1 to 
+Tapu Lele: newVariants changed from 1 to 
+Tapu Bulu: newVariants changed from 1 to 
+Tapu Fini: newVariants changed from 1 to 
+Nihilego: Egg Move 3 changed from Earth Power to Muddy Water
+Buzzwole: newVariants changed from 1 to 
+Pheromosa: newVariants changed from 1 to 
+Guzzlord: shvar changed from 1 to 3
+Guzzlord: newVariants changed from  to 1
+Marshadow: newVariants changed from 1 to 
+Stakataka: shvar changed from 1 to 3
+Stakataka: newVariants changed from  to 1
+Blacephalon: newVariants changed from 1 to 
+Scorbunny: shvar changed from 1 to 3
+Scorbunny: newVariants changed from  to 1
+Raboot: shvar changed from 1 to 3
+Raboot: newVariants changed from  to 1
+Cinderace: shvar changed from 1 to 3
+Cinderace: newVariants changed from  to 1
+Gigantamax Cinderace: shvar changed from 1 to 3
+Gigantamax Cinderace: newVariants changed from  to 1
+Skwovet: shvar changed from 1 to 3
+Skwovet: newVariants changed from  to 1
+Greedent: shvar changed from 1 to 3
+Greedent: newVariants changed from  to 1
 Rookidee: Feather Dance added to Common TM
 Corvisquire: Feather Dance added to Common TM
 Corviknight: Feather Dance added to Common TM
 Gigantamax Corviknight: Feather Dance added to Common TM
+Gigantamax Corviknight: newVariants changed from 1 to 
+Nickit: newVariants changed from 1 to 
+Thievul: newVariants changed from 1 to 
+Rolycoly: shvar changed from 1 to 3
+Rolycoly: newVariants changed from  to 1
+Carkol: shvar changed from 1 to 3
+Carkol: newVariants changed from  to 1
+Coalossal: shvar changed from 1 to 3
+Coalossal: newVariants changed from  to 1
+Gigantamax Coalossal: shvar changed from 1 to 3
+Gigantamax Coalossal: newVariants changed from  to 1
+Applin: newVariants changed from 1 to 
+Flapple: newVariants changed from 1 to 
+Gigantamax Flapple: newVariants changed from 1 to 
 Appletun: Passive changed from Well Baked Body to Harvest
+Appletun: newVariants changed from 1 to 
 Gigantamax Appletun: Passive changed from Well Baked Body to Harvest
+Gigantamax Appletun: newVariants changed from 1 to 
+Arrokuda: shvar changed from 1 to 3
+Arrokuda: newVariants changed from  to 1
+Barraskewda: shvar changed from 1 to 3
+Barraskewda: newVariants changed from  to 1
+Toxel: newVariants changed from 1 to 
+Amped Toxtricity: newVariants changed from 1 to 
 Lowkey Toxtricity: Zap Cannon removed from Great TM
+Lowkey Toxtricity: newVariants changed from 1 to 
+Gigantamax Toxtricity: newVariants changed from 1 to 
 Gigantamax Centiskorch: Def changed from 75 to 70
 Gigantamax Centiskorch: SpAtk changed from 94 to 95
 Gigantamax Centiskorch: Speed changed from 101 to 105
@@ -230,16 +510,28 @@ Gigantamax Grimmsnarl: SpAtk changed from 110 to 105
 Gigantamax Grimmsnarl: SpDef changed from 92 to 90
 Gigantamax Grimmsnarl: Speed changed from 65 to 70
 Perrserker: Bulk Up added to Great TM
+Sirfetchd: shvar changed from 1 to 3
+Sirfetchd: newVariants changed from  to 1
 Mr Rime: Ice Spinner added to Great TM
 Mr Rime: Haze added to Common TM
+Mr Rime: shvar changed from 1 to 3
+Mr Rime: newVariants changed from  to 1
 Gigantamax Alcremie: HP changed from 105 to 110
 Gigantamax Alcremie: Atk changed from 70 to 60
 Gigantamax Alcremie: SpAtk changed from 130 to 135
+Stonjourner: shvar changed from 1 to 3
+Stonjourner: newVariants changed from  to 1
+Eiscue: newVariants changed from 1 to 
+No Ice Eiscue: newVariants changed from 1 to 
 Female Indeedee: Encore removed from Common TM
+Duraludon: newVariants changed from  to 1
+Gigantamax Duraludon: newVariants changed from  to 1
 Eternatus: Sludge Wave changed from Ultra TM to Level 64
 Eternatus: Cosmic Power changed from Level 64 to Level 72
+Eternatus: newVariants changed from 1 to 
 Eternamax Eternatus: Sludge Wave changed from Ultra TM to Level 64
 Eternamax Eternatus: Cosmic Power changed from Level 64 to Level 72
+Eternamax Eternatus: newVariants changed from 1 to 
 Rapid Strike Urshifu: Roar removed from Common TM
 Rapid Strike Urshifu: Crunch removed from Great TM
 Rapid Strike Urshifu: Dark Pulse removed from Great TM
@@ -265,10 +557,56 @@ Regieleki: Safeguard added to Level 1
 Regidrago: Safeguard added to Level 1
 Calyrex: Passive changed from Harvest to Battle Bond
 Shadow Calyrex: Body Press removed from Ultra TM
+Wyrdeer: shvar changed from 1 to 3
+Wyrdeer: newVariants changed from  to 1
+Male Basculegion: newVariants changed from 1 to 
+Female Basculegion: newVariants changed from 1 to 
+Overqwil: newVariants changed from 1 to 
+Sprigatito: newVariants changed from 1 to 
+Floragato: newVariants changed from 1 to 
+Meowscarada: newVariants changed from 1 to 
+Fuecoco: newVariants changed from  to 1
+Crocalor: newVariants changed from  to 1
+Skeledirge: newVariants changed from  to 1
+Quaxly: newVariants changed from  to 1
+Quaxwell: newVariants changed from  to 1
+Quaquaval: newVariants changed from  to 1
+Tarountula: newVariants changed from 1 to 
+Spidops: newVariants changed from 1 to 
 Nymble: Rare Egg Move changed from Wicked Blow to Shift Gear
+Pawmi: shvar changed from 1 to 3
+Pawmi: newVariants changed from  to 1
+Pawmo: shvar changed from 1 to 3
+Pawmo: newVariants changed from  to 1
+Pawmot: shvar changed from 1 to 3
+Pawmot: newVariants changed from  to 1
+Smoliv: shvar changed from 1 to 3
+Smoliv: newVariants changed from  to 1
+Dolliv: shvar changed from 1 to 3
+Dolliv: newVariants changed from  to 1
+Arboliva: shvar changed from 1 to 3
+Arboliva: newVariants changed from  to 1
+Nacli: newVariants changed from  to 1
+Naclstack: newVariants changed from  to 1
+Garganacl: newVariants changed from  to 1
 Shroodle: Toxic Spikes added to Great TM
 Grafaiai: Toxic Spikes added to Great TM
 Grafaiai: First Impression removed from Ultra TM
+Bramblin: shvar changed from 1 to 3
+Bramblin: newVariants changed from  to 1
+Brambleghast: shvar changed from 1 to 3
+Brambleghast: newVariants changed from  to 1
+Klawf: newVariants changed from 1 to 
+Rellor: newVariants changed from 1 to 
+Rabsca: newVariants changed from 1 to 
+Tinkatink: newVariants changed from 1 to 
+Tinkatuff: newVariants changed from 1 to 
+Tinkaton: newVariants changed from 1 to 
+Greavard: shvar changed from 1 to 3
+Greavard: newVariants changed from  to 1
+Houndstone: shvar changed from 1 to 3
+Houndstone: newVariants changed from  to 1
+Veluza: newVariants changed from 1 to 
 Dondozo: Iron Tail added to Great TM
 Curly Tatsugiri: Egg Move 3 changed from Core Enforcer to Scald
 Curly Tatsugiri: Rare Egg Move changed from Fillet Away to Core Enforcer
@@ -288,22 +626,63 @@ Mega Droopy Tatsugiri: Triple Axel added to Ultra TM
 Mega Stretchy Tatsugiri: ab1 changed from Storm Drain to Special Order
 Mega Stretchy Tatsugiri: Passive changed from Parental Bond to Supreme Overlord
 Mega Stretchy Tatsugiri: Triple Axel added to Ultra TM
+Clodsire: shvar changed from 1 to 3
+Clodsire: newVariants changed from  to 1
+Great Tusk: newVariants changed from 1 to 
+Scream Tail: newVariants changed from 1 to 
+Brute Bonnet: newVariants changed from 1 to 
+Iron Treads: newVariants changed from 1 to 
+Iron Bundle: shvar changed from 1 to 3
+Iron Bundle: newVariants changed from  to 1
 Iron Jugulis: Egg Move 2 changed from Roost to Thunderbolt
+Iron Thorns: newVariants changed from 1 to 
+Chest Gimmighoul: newVariants changed from 1 to 
+Roaming Gimmighoul: newVariants changed from 1 to 
+Gholdengo: newVariants changed from 1 to 
+Wo Chien: newVariants changed from 1 to 
+Chien Pao: shvar changed from 1 to 3
+Chien Pao: newVariants changed from  to 1
+Ting Lu: newVariants changed from 1 to 
+Chi Yu: newVariants changed from 1 to 
+Roaring Moon: newVariants changed from 1 to 
+Walking Wake: shvar changed from 1 to 3
+Walking Wake: newVariants changed from  to 1
+Dipplin: newVariants changed from 1 to 
+Archaludon: newVariants changed from  to 1
+Hydrapple: newVariants changed from 1 to 
 Raging Bolt: Rare Egg Move changed from Electro Drift to Wildbolt Storm
+Raging Bolt: shvar changed from 1 to 3
+Raging Bolt: newVariants changed from  to 1
+Alola Vulpix: newVariants changed from 1 to 
 Alola Meowth: cost changed from 3 to 2
 Alola Persian: cost changed from 3 to 2
+Alola Grimer: shvar changed from 1 to 3
+Alola Grimer: newVariants changed from  to 1
+Alola Muk: shvar changed from 1 to 3
+Alola Muk: newVariants changed from  to 1
 Battle Bond Battle Bond Greninja: Skitter Smack added to Great TM
 Ash Battle Bond Greninja: Skitter Smack added to Great TM
 Galar Meowth: Bulk Up added to Great TM
 Galar Slowpoke: Passive changed from Oblivious to Lingering Aroma
+Galar Farfetchd: shvar changed from 1 to 3
+Galar Farfetchd: newVariants changed from  to 1
 Galar Mr Mime: Haze added to Common TM
+Galar Mr Mime: shvar changed from 1 to 3
+Galar Mr Mime: newVariants changed from  to 1
+Galar Stunfisk: shvar changed from 1 to 3
+Galar Stunfisk: newVariants changed from  to 1
 Hisui Typhlosion: Mega Kick added to Great TM
 Hisui Typhlosion: Mystical Fire added to Great TM
+Hisui Typhlosion: newVariants changed from 1 to 
+Hisui Qwilfish: newVariants changed from 1 to 
 Hisui Samurott: Superpower added to Ultra TM
+Hisui Basculin: newVariants changed from 1 to 
 Hisui Zorua: Egg Move 2 changed from Secret Sword to Aura Sphere
 Blaze Paldea Tauros: Surf removed from Ultra TM
 Blaze Paldea Tauros: Assurance removed from Common TM
 Aqua Paldea Tauros: Sunny Day removed from Common TM
 Aqua Paldea Tauros: Assurance removed from Common TM
+Paldea Wooper: shvar changed from 1 to 3
+Paldea Wooper: newVariants changed from  to 1
 Bloodmoon Ursaluna: Egg Move 3 changed from Sandsear Storm to Moongeist Beam
 Bloodmoon Ursaluna: Rare Egg Move changed from Boomburst to Sandsear Storm
